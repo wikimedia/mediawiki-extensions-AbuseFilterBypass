@@ -2,10 +2,11 @@
 	"@metadata": {
 		"authors": [
 			"Jeeputer",
-			"Sunfyre"
+			"Sunfyre",
+			"LProfo"
 		]
 	},
 	"abusefilterbypass-desc": "اجازه به کاربران مورد اعتماد برای عبور از تمام پالایه‌های ویرایش",
-	"right-abusefilter-bypass": "عبور از تمام پالایه‌های ویرایش",
-	"action-abusefilter-bypass": "عبور از تمام پالایه‌های ویرایش"
+	"right-abusefilter-bypass": "عبور از همهٔ پالایه‌های ویرایش",
+	"action-abusefilter-bypass": "عبور از همهٔ پالایه‌های ویرایش"
 }
