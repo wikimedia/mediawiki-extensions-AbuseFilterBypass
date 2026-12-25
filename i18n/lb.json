@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Volvox"
+		]
+	},
+	"abusefilterbypass-desc": "Erlaabt et privilegiéierte Benotzer fir all Mëssbrauchsfilteren z'ëmgoen",
+	"right-abusefilter-bypass": "All Mëssbrauchsfilter ëmgoen",
+	"action-abusefilter-bypass": "all Mëssbrauchsfilter z'ëmgoen"
+}
